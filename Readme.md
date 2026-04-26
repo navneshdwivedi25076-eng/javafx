@@ -117,6 +117,6 @@ java MainApp
 
 ## 👨‍💻 Author
 
-Your Name
+Priyanshu Dwivedi
 
 ---
